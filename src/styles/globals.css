@@ -1,0 +1,51 @@
+@keyframes orbit1 {
+  0%   { transform: rotateX(75deg) rotateZ(0deg); }
+  100% { transform: rotateX(75deg) rotateZ(360deg); }
+}
+@keyframes orbit2 {
+  0%   { transform: rotateX(50deg) rotateY(30deg) rotateZ(0deg); }
+  100% { transform: rotateX(50deg) rotateY(30deg) rotateZ(360deg); }
+}
+@keyframes orbit3 {
+  0%   { transform: rotateX(65deg) rotateY(-25deg) rotateZ(0deg); }
+  100% { transform: rotateX(65deg) rotateY(-25deg) rotateZ(360deg); }
+}
+
+.ring-1 {
+  position: absolute;
+  border-radius: 50%;
+  width: 122%;
+  height: 122%;
+  top: -11%;
+  left: -11%;
+  border: 1.5px solid rgba(0, 245, 255, 0.75);
+  box-shadow: 0 0 18px rgba(0, 245, 255, 0.45), inset 0 0 10px rgba(0, 245, 255, 0.1);
+  animation: orbit1 5s linear infinite;
+}
+.ring-2 {
+  position: absolute;
+  border-radius: 50%;
+  width: 148%;
+  height: 148%;
+  top: -24%;
+  left: -24%;
+  border: 1px solid rgba(191, 0, 255, 0.65);
+  box-shadow: 0 0 12px rgba(191, 0, 255, 0.35);
+  animation: orbit2 8s linear infinite;
+}
+.ring-3 {
+  position: absolute;
+  border-radius: 50%;
+  width: 174%;
+  height: 174%;
+  top: -37%;
+  left: -37%;
+  border: 1px dashed rgba(68, 102, 255, 0.45);
+  animation: orbit3 13s linear infinite reverse;
+}
+
+@keyframes float-y {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-12px); }
+}
+.float-anim { animation: float-y 4s ease-in-out infinite; }
